@@ -1,1 +1,1 @@
-{"versionCode":15,"versionName":"1.7.1","apk":"https://raw.githubusercontent.com/splinteredapex/podhaven-releases/main/Podhaven.apk","notes":"Offline never hangs: dead connections are detected in seconds and the app switches to downloads; unavailable shows are greyed out."}
+{"versionCode":16,"versionName":"1.7.2","apk":"https://raw.githubusercontent.com/splinteredapex/podhaven-releases/main/Podhaven.apk","notes":"Fix: night mode could raise screen brightness. It now only ever darkens the app."}
