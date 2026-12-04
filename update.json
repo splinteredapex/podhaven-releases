@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.4.2",
+  "versionCode": 9,
+  "versionName": "1.5.0",
   "apk": "https://raw.githubusercontent.com/splinteredapex/podhaven-releases/main/Podhaven.apk",
-  "notes": "Discover now opens a preview page. Subscribe and \u2605 Favourite toggles on every show page."
+  "notes": "Sticky header with Podhaven home button, accent border, update check every time you open the app."
 }
