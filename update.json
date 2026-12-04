@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.4.1",
+  "versionCode": 8,
+  "versionName": "1.4.2",
   "apk": "https://raw.githubusercontent.com/splinteredapex/podhaven-releases/main/Podhaven.apk",
-  "notes": "Smart playlists, suggestions, Fit to time from playlists, self-update."
+  "notes": "Discover now opens a preview page. Subscribe and \u2605 Favourite toggles on every show page."
 }
