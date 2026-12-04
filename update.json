@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.5.0",
+  "versionCode": 10,
+  "versionName": "1.5.1",
   "apk": "https://raw.githubusercontent.com/splinteredapex/podhaven-releases/main/Podhaven.apk",
-  "notes": "Sticky header with Podhaven home button, accent border, update check every time you open the app."
+  "notes": "Update button in Library, accent colour choice, subtle carbon texture on the header and nav bar."
 }
