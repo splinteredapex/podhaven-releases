@@ -1,1 +1,1 @@
-{"versionCode":12,"versionName":"1.6.1","apk":"https://raw.githubusercontent.com/splinteredapex/podhaven-releases/main/Podhaven.apk","notes":"Much faster Discover and artwork loading; smoother app while playing; slow artwork loads now logged."}
+{"versionCode":13,"versionName":"1.6.2","apk":"https://raw.githubusercontent.com/splinteredapex/podhaven-releases/main/Podhaven.apk","notes":"Performance pass: show pages load 20 episodes at a time, play responds instantly, faster start and refresh."}
