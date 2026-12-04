@@ -1,1 +1,1 @@
-{"versionCode":14,"versionName":"1.7.0","apk":"https://raw.githubusercontent.com/splinteredapex/podhaven-releases/main/Podhaven.apk","notes":"Night mode: automatic quieter volume and a dimmer, warmer look at night (Settings > Night mode)."}
+{"versionCode":15,"versionName":"1.7.1","apk":"https://raw.githubusercontent.com/splinteredapex/podhaven-releases/main/Podhaven.apk","notes":"Offline never hangs: dead connections are detected in seconds and the app switches to downloads; unavailable shows are greyed out."}
