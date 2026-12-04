@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.5.1",
+  "versionCode": 11,
+  "versionName": "1.6.0",
   "apk": "https://raw.githubusercontent.com/splinteredapex/podhaven-releases/main/Podhaven.apk",
-  "notes": "Update button in Library, accent colour choice, subtle carbon texture on the header and nav bar."
+  "notes": "\u2022 Chapters + tappable timestamps in show notes\n\u2022 Swipe right to queue, left to mark played\n\u2022 Per-show skip silence, intro and outro skip\n\u2022 Faster refresh, smaller cached artwork\n\u2022 Tablet/landscape layout\n\u2022 Fit to time hour/minute wheels\n\u2022 Tabs always return to their main page\n\u2022 Crash log sharing"
 }
