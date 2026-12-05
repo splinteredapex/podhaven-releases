@@ -1,1 +1,1 @@
-{"versionCode":16,"versionName":"1.7.2","apk":"https://raw.githubusercontent.com/splinteredapex/podhaven-releases/main/Podhaven.apk","notes":"Fix: night mode could raise screen brightness. It now only ever darkens the app."}
+{"versionCode":17,"versionName":"1.7.3","apk":"https://raw.githubusercontent.com/splinteredapex/podhaven-releases/main/Podhaven.apk","notes":"New floating pill-style bottom navigation."}
