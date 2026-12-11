@@ -1,1 +1,1 @@
-{"versionCode":20,"versionName":"1.8.2","apk":"https://raw.githubusercontent.com/splinteredapex/podhaven-releases/main/Podhaven.apk","notes":"Easier swipes (just over halfway), with the confirmation and Undo shown in the row itself."}
+{"versionCode":21,"versionName":"1.8.3","apk":"https://raw.githubusercontent.com/splinteredapex/podhaven-releases/main/Podhaven.apk","notes":"Library now checks for new episodes whenever you open or return to the app (at most every 5 minutes, never offline)."}
